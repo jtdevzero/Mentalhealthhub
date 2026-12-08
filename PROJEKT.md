@@ -64,7 +64,7 @@ Kódátnézésből (2026-12-08), QA még nem volt. A sorszámok az `index.html`-
 
 ## Utolsó QA-ítélet
 
-Folyamatban – a 2026-12-08-i független QA eredménye a PR-kommentben lesz.
+2026-12-08 – **Élesíthető** (a PROJEKT.md-PR, csak dokumentáció). Az app állapota: az app még nem kiadható: kritikus – tiltott tárhely / sérült JSON esetén üres hub (index.html:679-685), tárolt XSS a kliensnévben (773); fontos – kliens törlésekor elcsúszó index. Részletek: a PR #1 QA-kommentje.
 
 ## Mentett adatok formátuma
 
